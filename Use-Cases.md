@@ -2,7 +2,7 @@
 
 <img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/UseCaseDiagram.png" width=900>
 
-# Use Case Description 
+# Use Case Descriptions
 
 ## Use Case 01: Login
 #### User:

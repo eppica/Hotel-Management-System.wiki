@@ -21,7 +21,7 @@ This Use Case begins when the user opens the system. The goal is to allow the sy
 - The system validates the data
 
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/Login.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/Login.png" width="500">
 
 ### Alternative Flow:
 
@@ -29,14 +29,14 @@ This Use Case begins when the user opens the system. The goal is to allow the sy
 - The system request the user to fill the form again
 - The user fills in the form
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/AlternativeLogin.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/AlternativeLogin.png" width="500">
 
 ### Post conditions:
 - The system create user session
 - The system returns Dashboard page, a different one for each user (Owner or Staff)
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/OwnerDashboard.png" width="300">
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/StaffDashboard.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/OwnerDashboard.png" width="500">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/StaffDashboard.png" width="500">
 
 ## Use Case 02: Create Staff
 
@@ -54,13 +54,13 @@ This Use Case begins when the user open the New Staff page.
     - Login
     - Password
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/NewStaff.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/NewStaff.png" width="500">
 
 ### Post conditions:
 - The system saves the Staff in the Database
 - The system returns the Staff page
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/Staff.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/Staff.png" width="500">
 
 ## Use Case 03: Create Room Type
 
@@ -77,13 +77,13 @@ This Use Case begins when the user open the New Room Type page.
     - Description 
     - Daily Price
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/NewRoomType.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/NewRoomType.png" width="500">
 
 ### Post conditions:
 - The system saves the Room Type in the Database
 - The system returns the Room Type page
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/RoomType.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/RoomType.png" width="500">
 
 ## Use Case 04: Create Room 
 
@@ -99,13 +99,13 @@ This Use Case begins when the user open the New Room page.
     - Number
     - Room Type
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/NewRoom.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/NewRoom.png" width="500">
 
 ### Post conditions:
 - The system saves the Room in the Database
 - The system returns the Room page
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/Room.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/Room.png" width="500">
 
 ## Use Case 05: Create Guest
 
@@ -124,13 +124,13 @@ This Use Case begins when the user open the New Guest page, when a Guest without
     - Email
     - Phone number
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/NewGuest.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/NewGuest.png" width="500">
 
 ### Post conditions:
 - The system saves the Guest in the Database
 - The system returns the Guest page
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/Guest.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/Guest.png" width="500">
 
 
 ## Use Case 06: Booking
@@ -151,13 +151,13 @@ This Use Case begins when the user open the New Booking page, when a Guest want 
     - Departure date
 - The system calculates the total and add the staff id to the booking
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/NewBooking.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/NewBooking.png" width="500">
 
 ### Post conditions:
 - The system saves the Booking in the Database
 - The system returns the Booking page
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/Booking.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/Booking.png" width="500">
 
 ## Use Case 07: Check-in
 
@@ -172,14 +172,14 @@ This Use Case begins when the user request a check-in for a booking when a Guest
 - The user opens the Check-in confirmation, from the Dashboard page
 - The system generate the keys for date and time of Check-in and the session staff
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/CheckInDashboard.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/CheckInDashboard.png" width="500">
 
 ### Alternative Flow:
 
 - The user opens the Check-in confirmation, from the Booking page
 - The system generate the keys for date and time of Check-in and the session staff
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/CheckInBooking.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/CheckInBooking.png" width="500">
 
 ### Post conditions:
 - The system saves the Check-in in the Database
@@ -219,8 +219,8 @@ This Use Case begins when the user request a check-out for a booking when a Gues
 - The user opens the Check-out confirmation from Booking page or Dashboard page
 - The system generate the keys for date and time of Check-out and the session staff
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/CheckOutBooking.png" width="300">
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/CheckOutDashboard.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/CheckOutBooking.png" width="500">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/CheckOutDashboard.png" width="500">
 
 ### Alternative Flow:
 
@@ -228,7 +228,7 @@ This Use Case begins when the user request a check-out for a booking when a Gues
 - The system does not show the Check-out option
 - The user receive the payment of that booking
 
-<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/NoCheckOut.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/NoCheckOut.png" width="500">
 
 
 ### Post conditions:

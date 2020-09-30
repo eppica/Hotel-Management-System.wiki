@@ -3,7 +3,7 @@
 Hotel Management System is a web application developed mainly in Java to Language Programmim class of our IT course. It is supposed to supply the basics necessities of a real hotel, like check-in, check-out and booking management, improving our knowledge about programming and real necessities of business. 
 
 
-## Functionalities
+## Features
 
 - Booking
 - Check-in and check-out

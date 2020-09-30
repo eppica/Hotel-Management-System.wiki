@@ -34,7 +34,7 @@
 [fr]: https://github.com/LBeghini/Hotel-Management-System/wiki/System-Requirements#functional-requirements
 [nfr]: https://github.com/LBeghini/Hotel-Management-System/wiki/System-Requirements#non-functional-requirements
 [uc]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases
-[ucdi]: https://github.com/LBeghini/Hotel-Management-System/blob/master/img/UseCaseDiagram.png
+[ucdi]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-diagram
 [ucde]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-description
 [uc01]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-01-login
 [uc02]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-02-create-staff

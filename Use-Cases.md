@@ -216,8 +216,11 @@ This Use Case begins when the user request a check-out for a booking when a Gues
 ### Main Flow:
 
 - The system verify and the payment is received for that booking 
-- The user opens the Check-out confirmation.
+- The user opens the Check-out confirmation from Booking page or Dashboard page
 - The system generate the keys for date and time of Check-out and the session staff
+
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/CheckOutBooking.png" width="300">
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/CheckOutDashboard.png" width="300">
 
 ### Alternative Flow:
 
@@ -225,7 +228,9 @@ This Use Case begins when the user request a check-out for a booking when a Gues
 - The system does not show the Check-out option
 - The user receive the payment of that booking
 
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/NoCheckOut.png" width="300">
+
+
 ### Post conditions:
 - The system saves the Check-out in the Database
-
-
+- The system returns the Booking page

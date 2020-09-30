@@ -7,7 +7,7 @@
 * [System Requirements][sysr]
    * [Functional Requirements][fr]
    * [Non-Functional Requirements][nfr]
-* [Use Cases][sysr]
+* [Use Cases][uc]
    * [Use Case Diagram][ucdi]
    * [Use Case Descriptions][ucde]
       * [UC01: Login][uc01]
@@ -30,6 +30,7 @@
 [sysr]: https://github.com/LBeghini/Hotel-Management-System/wiki/System-Requirements
 [fr]: https://github.com/LBeghini/Hotel-Management-System/wiki/System-Requirements#functional-requirements
 [nfr]: https://github.com/LBeghini/Hotel-Management-System/wiki/System-Requirements#non-functional-requirements
+[uc]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases
 [ucdi]: https://github.com/LBeghini/Hotel-Management-System/blob/master/img/UseCaseDiagram.png
 [ucde]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-description
 [uc01]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-01-login

@@ -200,6 +200,7 @@ This Use Case begins when the user open the Payment option, when a Guest wants t
       - payment method (cash, card)
 - The system generate the keys for date and time of the payment and the session staff
 
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/PaymentBooking.png" width="500">
 
 ### Post conditions:
 - The system saves the Booking in the Database

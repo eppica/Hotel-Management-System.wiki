@@ -1,0 +1,165 @@
+# Use Case 01: Login
+
+### User:
+Owner, Staff
+
+### Abstract:
+This Use Case begins when the user opens the system. The goal is to allow the system to control the access to the functions of the program.
+
+## Main Flow:
+
+- The user request a page to the system
+- The system returns the login page
+- The user fills in the login form, with the attributes: login, password
+- The system validates the data
+
+## Alternative Flow:
+
+- The system does not validate the data
+- The system request the user to fill the form again
+- The user fills in the form
+
+## Post conditions:
+- The system create user session
+- The system returns Dashboard page
+
+# Use Case 02: Create Staff
+
+### User:
+Owner
+
+### Abstract:
+This Use Case begins when the user open the New Staff page.
+
+## Main Flow:
+
+- The user fills in the New Staff form, with the attributes: Name, Access Level, Login and Password
+- The system returns the Staff page
+
+## Post conditions:
+- The system saves the Staff in the Database
+
+# Use Case 03: Create Room Type
+
+### User:
+Owner
+
+### Abstract:
+This Use Case begins when the user open the New Room Type page.
+
+## Main Flow:
+
+- The user fills in the New Room Type form, with the attributes: Name, description and Daily Price
+- The system returns the Room Type page
+
+## Post conditions:
+- The system saves the Room Type in the Database
+
+# Use Case 04: Create Room 
+
+### User:
+Owner
+
+### Abstract:
+This Use Case begins when the user open the New Room page.
+
+## Main Flow:
+
+- The user fills in the New Room form, with the attributes: Number and Room Type
+- The system returns the Room page
+
+## Post conditions:
+- The system saves the Room in the Database
+
+# Use Case 05: Create Guest
+
+### User:
+Owner, Staff
+
+### Abstract:
+This Use Case begins when the user open the New Guest page, when a Guest without a record in the system comes to the hotel.
+
+## Main Flow:
+
+- The user fills in the New Guest form, with the attributes: name, document, birth date, email and phone number.
+- The system returns the Guest page
+
+## Post conditions:
+- The system saves the Guest in the Database
+
+# Use Case 06: Booking
+
+### User:
+Owner, Staff
+
+### Abstract:
+This Use Case begins when the user open the New Booking page, when a Guest want to make a reservation.
+
+## Main Flow:
+
+- The user fills in the New Booking form, with the attributes: Room number, Guest, arrival date, departure date.
+- The system calculates the total and add the staff id to the booking
+- The system returns the Booking page
+
+## Post conditions:
+- The system saves the Booking in the Database
+
+# Use Case 07: Check-in
+
+### User:
+Owner, Staff
+
+### Abstract:
+This Use Case begins when the user request a check-in for a booking when a Guest arrives.
+
+## Main Flow:
+
+- The user opens the Check-in confirmation.
+- The system generate the keys for date and time of Check-in and the session staff
+- The system returns the Booking page
+
+## Post conditions:
+- The system saves the Check-in in the Database
+
+# Use Case 08: Receive Payment
+
+### User:
+Owner, Staff
+
+### Abstract:
+This Use Case begins when the user open the Payment option, when a Guest wants to pay for his reservation.
+
+## Main Flow:
+
+- The user fills in the Payment form, with the attributes: payment value and method (cash, card).
+- The system generate the keys for date and time of the payment and the session staff
+- The system returns the Booking page
+
+## Post conditions:
+- The system saves the Booking in the Database
+
+# Use Case 09: Check-out
+
+### User:
+Owner, Staff
+
+### Abstract:
+This Use Case begins when the user request a check-out for a booking when a Guest is leaving.
+
+## Main Flow:
+
+- The system verify and the payment is received for that booking 
+- The user opens the Check-out confirmation.
+- The system generate the keys for date and time of Check-out and the session staff
+- The system returns the Booking page
+
+## Alternative Flow:
+
+- The system verify and the payment is not received for that booking 
+- The system does not show the Check-out option
+- The user receive the payment of that booking
+
+## Post conditions:
+- The system saves the Check-out in the Database
+
+

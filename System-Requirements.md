@@ -57,8 +57,8 @@
 
 ### NFR04. The system must allow Owner to edit and delete Payment
 
-### NFR04. The system must allow the Owner to delete Check-in or Check-out
+### NFR05. The system must allow the Owner to delete Check-in or Check-out
 
-### NFR05. The system must allow the Staff to edit and delete Guest
+### NFR06. The system must allow the Staff to edit and delete Guest
 
-### NFR06. The system must allow the Staff to edit and delete Booking
+### NFR07. The system must allow the Staff to edit and delete Booking

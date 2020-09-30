@@ -19,6 +19,9 @@
       * [UC07: Check-in][uc07]
       * [UC08: Receive Payment][uc08]
       * [UC09: Check-out][uc09]
+* [Diagrams][dia]
+   * [Class Diagram][cdia]
+   * [Database Diagram][dbdia]
 
 
 
@@ -42,3 +45,6 @@
 [uc07]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-07-check-in
 [uc08]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-08-receive-payment
 [uc09]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-09-check-out
+[dia]: https://github.com/LBeghini/Hotel-Management-System/wiki/Diagrams
+[cdia]: https://github.com/LBeghini/Hotel-Management-System/wiki/Diagrams#class-diagram
+[dbdia]: https://github.com/LBeghini/Hotel-Management-System/wiki/Diagrams#database-diagram

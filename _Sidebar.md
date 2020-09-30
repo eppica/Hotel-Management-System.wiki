@@ -32,6 +32,12 @@
 [nfr]: https://github.com/LBeghini/Hotel-Management-System/wiki/System-Requirements#non-functional-requirements
 [ucdi]: https://github.com/LBeghini/Hotel-Management-System/blob/master/img/UseCaseDiagram.png
 [ucde]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-description
-[uc09]
-[uc09]
-[uc09]
+[uc01]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-01-login
+[uc02]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-02-create-staff
+[uc03]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-03-create-room-type
+[uc04]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-04-create-room
+[uc05]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-05-create-guest
+[uc06]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-06-booking
+[uc07]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-07-check-in
+[uc08]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-08-receive-payment
+[uc09]: https://github.com/LBeghini/Hotel-Management-System/wiki/Use-Cases#use-case-09-check-out

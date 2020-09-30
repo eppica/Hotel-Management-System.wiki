@@ -30,6 +30,7 @@
 
 ### FR07. The system must allow the staff to book Guests, with the attributes:
 - Room  
+- Room Type
 - Guest
 - Arrival  
 - Departure

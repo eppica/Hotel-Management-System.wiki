@@ -1,7 +1,7 @@
 # Hotel Management System
 
 * [Home][home]
-   * [Funcionalities][func]
+   * [Features][feat]
    * [Technologies][tech]
    * [Development Environment][de]
 * [System Requirements][sysr]
@@ -27,7 +27,7 @@
 
 
 [home]: https://github.com/LBeghini/Hotel-Management-System/wiki
-[func]: https://github.com/LBeghini/Hotel-Management-System/wiki#functionalities
+[feat]: https://github.com/LBeghini/Hotel-Management-System/wiki#functionalities
 [tech]: https://github.com/LBeghini/Hotel-Management-System/wiki#technologies
 [de]: https://github.com/LBeghini/Hotel-Management-System/wiki#development-enviroment
 [sysr]: https://github.com/LBeghini/Hotel-Management-System/wiki/System-Requirements

@@ -1,12 +1,17 @@
-# Use Case 01: Login
+# Use Case Diagram
 
-### User:
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/UseCaseDiagram.png" width=900>
+
+# Use Case Description 
+
+## Use Case 01: Login
+#### User:
 Owner, Staff
 
-### Abstract:
+#### Abstract:
 This Use Case begins when the user opens the system. The goal is to allow the system to control the access to the functions of the program.
 
-## Main Flow:
+### Main Flow:
 
 - The user request a page to the system
 - The system returns the login page
@@ -15,25 +20,25 @@ This Use Case begins when the user opens the system. The goal is to allow the sy
     - password
 - The system validates the data
 
-## Alternative Flow:
+### Alternative Flow:
 
 - The system does not validate the data
 - The system request the user to fill the form again
 - The user fills in the form
 
-## Post conditions:
+### Post conditions:
 - The system create user session
 - The system returns Dashboard page
 
-# Use Case 02: Create Staff
+## Use Case 02: Create Staff
 
-### User:
+#### User:
 Owner
 
-### Abstract:
+#### Abstract:
 This Use Case begins when the user open the New Staff page.
 
-## Main Flow:
+### Main Flow:
 
 - The user fills in the New Staff form, with the attributes: 
     - Name
@@ -42,18 +47,18 @@ This Use Case begins when the user open the New Staff page.
     - Password
 - The system returns the Staff page
 
-## Post conditions:
+### Post conditions:
 - The system saves the Staff in the Database
 
 # Use Case 03: Create Room Type
 
-### User:
+#### User:
 Owner
 
-### Abstract:
+#### Abstract:
 This Use Case begins when the user open the New Room Type page.
 
-## Main Flow:
+### Main Flow:
 
 - The user fills in the New Room Type form, with the attributes: 
     - Name
@@ -61,36 +66,36 @@ This Use Case begins when the user open the New Room Type page.
     - Daily Price
 - The system returns the Room Type page
 
-## Post conditions:
+### Post conditions:
 - The system saves the Room Type in the Database
 
 # Use Case 04: Create Room 
 
-### User:
+#### User:
 Owner
 
-### Abstract:
+#### Abstract:
 This Use Case begins when the user open the New Room page.
 
-## Main Flow:
+### Main Flow:
 
 - The user fills in the New Room form, with the attributes: 
     - Number
     - Room Type
 - The system returns the Room page
 
-## Post conditions:
+### Post conditions:
 - The system saves the Room in the Database
 
-# Use Case 05: Create Guest
+## Use Case 05: Create Guest
 
-### User:
+#### User:
 Owner, Staff
 
-### Abstract:
+#### Abstract:
 This Use Case begins when the user open the New Guest page, when a Guest without a record in the system comes to the hotel.
 
-## Main Flow:
+### Main Flow:
 
 - The user fills in the New Guest form, with the attributes: 
     - Name
@@ -100,18 +105,18 @@ This Use Case begins when the user open the New Guest page, when a Guest without
     - Phone number
 - The system returns the Guest page
 
-## Post conditions:
+### Post conditions:
 - The system saves the Guest in the Database
 
-# Use Case 06: Booking
+## Use Case 06: Booking
 
-### User:
+#### User:
 Owner, Staff
 
-### Abstract:
+#### Abstract:
 This Use Case begins when the user open the New Booking page, when a Guest want to make a reservation.
 
-## Main Flow:
+### Main Flow:
 
 - The user fills in the New Booking form, with the attributes: 
     - Room number
@@ -121,35 +126,35 @@ This Use Case begins when the user open the New Booking page, when a Guest want 
 - The system calculates the total and add the staff id to the booking
 - The system returns the Booking page
 
-## Post conditions:
+### Post conditions:
 - The system saves the Booking in the Database
 
-# Use Case 07: Check-in
+## Use Case 07: Check-in
 
-### User:
+#### User:
 Owner, Staff
 
-### Abstract:
+#### Abstract:
 This Use Case begins when the user request a check-in for a booking when a Guest arrives.
 
-## Main Flow:
+### Main Flow:
 
 - The user opens the Check-in confirmation.
 - The system generate the keys for date and time of Check-in and the session staff
 - The system returns the Booking page
 
-## Post conditions:
+### Post conditions:
 - The system saves the Check-in in the Database
 
-# Use Case 08: Receive Payment
+## Use Case 08: Receive Payment
 
-### User:
+#### User:
 Owner, Staff
 
-### Abstract:
+#### Abstract:
 This Use Case begins when the user open the Payment option, when a Guest wants to pay for his reservation.
 
-## Main Flow:
+### Main Flow:
 
 - The user fills in the Payment form, with the attributes: 
       - payment value 
@@ -157,31 +162,31 @@ This Use Case begins when the user open the Payment option, when a Guest wants t
 - The system generate the keys for date and time of the payment and the session staff
 - The system returns the Booking page
 
-## Post conditions:
+### Post conditions:
 - The system saves the Booking in the Database
 
-# Use Case 09: Check-out
+## Use Case 09: Check-out
 
-### User:
+#### User:
 Owner, Staff
 
-### Abstract:
+#### Abstract:
 This Use Case begins when the user request a check-out for a booking when a Guest is leaving.
 
-## Main Flow:
+### Main Flow:
 
 - The system verify and the payment is received for that booking 
 - The user opens the Check-out confirmation.
 - The system generate the keys for date and time of Check-out and the session staff
 - The system returns the Booking page
 
-## Alternative Flow:
+### Alternative Flow:
 
 - The system verify and the payment is not received for that booking 
 - The system does not show the Check-out option
 - The user receive the payment of that booking
 
-## Post conditions:
+### Post conditions:
 - The system saves the Check-out in the Database
 
 

@@ -50,7 +50,7 @@ This Use Case begins when the user open the New Staff page.
 ### Post conditions:
 - The system saves the Staff in the Database
 
-# Use Case 03: Create Room Type
+## Use Case 03: Create Room Type
 
 #### User:
 Owner
@@ -69,7 +69,7 @@ This Use Case begins when the user open the New Room Type page.
 ### Post conditions:
 - The system saves the Room Type in the Database
 
-# Use Case 04: Create Room 
+## Use Case 04: Create Room 
 
 #### User:
 Owner

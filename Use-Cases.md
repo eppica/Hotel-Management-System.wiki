@@ -10,7 +10,9 @@ This Use Case begins when the user opens the system. The goal is to allow the sy
 
 - The user request a page to the system
 - The system returns the login page
-- The user fills in the login form, with the attributes: login, password
+- The user fills in the login form, with the attributes: 
+    - login  
+    - password
 - The system validates the data
 
 ## Alternative Flow:
@@ -33,7 +35,11 @@ This Use Case begins when the user open the New Staff page.
 
 ## Main Flow:
 
-- The user fills in the New Staff form, with the attributes: Name, Access Level, Login and Password
+- The user fills in the New Staff form, with the attributes: 
+    - Name
+    - Access Level
+    - Login
+    - Password
 - The system returns the Staff page
 
 ## Post conditions:
@@ -49,7 +55,10 @@ This Use Case begins when the user open the New Room Type page.
 
 ## Main Flow:
 
-- The user fills in the New Room Type form, with the attributes: Name, description and Daily Price
+- The user fills in the New Room Type form, with the attributes: 
+    - Name
+    - Description 
+    - Daily Price
 - The system returns the Room Type page
 
 ## Post conditions:
@@ -65,7 +74,9 @@ This Use Case begins when the user open the New Room page.
 
 ## Main Flow:
 
-- The user fills in the New Room form, with the attributes: Number and Room Type
+- The user fills in the New Room form, with the attributes: 
+    - Number
+    - Room Type
 - The system returns the Room page
 
 ## Post conditions:
@@ -81,7 +92,12 @@ This Use Case begins when the user open the New Guest page, when a Guest without
 
 ## Main Flow:
 
-- The user fills in the New Guest form, with the attributes: name, document, birth date, email and phone number.
+- The user fills in the New Guest form, with the attributes: 
+    - Name
+    - Document
+    - Birth date
+    - Email
+    - Phone number
 - The system returns the Guest page
 
 ## Post conditions:
@@ -97,7 +113,11 @@ This Use Case begins when the user open the New Booking page, when a Guest want 
 
 ## Main Flow:
 
-- The user fills in the New Booking form, with the attributes: Room number, Guest, arrival date, departure date.
+- The user fills in the New Booking form, with the attributes: 
+    - Room number
+    - Guest
+    - Arrival date
+    - Departure date
 - The system calculates the total and add the staff id to the booking
 - The system returns the Booking page
 
@@ -131,7 +151,9 @@ This Use Case begins when the user open the Payment option, when a Guest wants t
 
 ## Main Flow:
 
-- The user fills in the Payment form, with the attributes: payment value and method (cash, card).
+- The user fills in the Payment form, with the attributes: 
+      - payment value 
+      - payment method (cash, card).
 - The system generate the keys for date and time of the payment and the session staff
 - The system returns the Booking page
 

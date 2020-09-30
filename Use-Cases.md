@@ -20,15 +20,21 @@ This Use Case begins when the user opens the system. The goal is to allow the sy
     - password
 - The system validates the data
 
+
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/Login.png" width="300">
+
 ### Alternative Flow:
 
-- The system does not validate the data
+- The system does not validate the data and output a error message
 - The system request the user to fill the form again
 - The user fills in the form
+
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/AlternativeLogin.png" width="300">
 
 ### Post conditions:
 - The system create user session
 - The system returns Dashboard page
+
 
 ## Use Case 02: Create Staff
 
@@ -46,6 +52,8 @@ This Use Case begins when the user open the New Staff page.
     - Login
     - Password
 - The system returns the Staff page
+
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/Staff.png" width="300">
 
 ### Post conditions:
 - The system saves the Staff in the Database
@@ -66,6 +74,9 @@ This Use Case begins when the user open the New Room Type page.
     - Daily Price
 - The system returns the Room Type page
 
+
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/RoomType.png" width="300">
+
 ### Post conditions:
 - The system saves the Room Type in the Database
 
@@ -83,6 +94,9 @@ This Use Case begins when the user open the New Room page.
     - Number
     - Room Type
 - The system returns the Room page
+
+
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/Room.png" width="300">
 
 ### Post conditions:
 - The system saves the Room in the Database
@@ -105,6 +119,9 @@ This Use Case begins when the user open the New Guest page, when a Guest without
     - Phone number
 - The system returns the Guest page
 
+
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/Guest.png" width="300">
+
 ### Post conditions:
 - The system saves the Guest in the Database
 
@@ -118,13 +135,16 @@ This Use Case begins when the user open the New Booking page, when a Guest want 
 
 ### Main Flow:
 
-- The user fills in the New Booking form, with the attributes: 
+- The user fills in the [New Booking form], with the attributes: 
     - Room number
+    - Room type
     - Guest
     - Arrival date
     - Departure date
 - The system calculates the total and add the staff id to the booking
 - The system returns the Booking page
+
+<img src="https://github.com/LBeghini/Hotel-Management-System/blob/master/img/mockup/NewBooking.png" width="300">
 
 ### Post conditions:
 - The system saves the Booking in the Database
@@ -156,9 +176,9 @@ This Use Case begins when the user open the Payment option, when a Guest wants t
 
 ### Main Flow:
 
-- The user fills in the Payment form, with the attributes: 
+- The user fills in the Payment form, with the attributes:
       - payment value 
-      - payment method (cash, card).
+      - payment method (cash, card)
 - The system generate the keys for date and time of the payment and the session staff
 - The system returns the Booking page
 

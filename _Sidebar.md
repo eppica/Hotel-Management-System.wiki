@@ -2,8 +2,6 @@
 
 * [Home][home]
    * [Features][feat]
-   * [Technologies][tech]
-   * [Development Environment][de]
 * [System Requirements][sysr]
    * [Functional Requirements][fr]
    * [Non-Functional Requirements][nfr]
@@ -27,8 +25,6 @@
 
 
 [home]: https://github.com/LBeghini/Hotel-Management-System/wiki
-[feat]: https://github.com/LBeghini/Hotel-Management-System/wiki#functionalities
-[tech]: https://github.com/LBeghini/Hotel-Management-System/wiki#technologies
 [de]: https://github.com/LBeghini/Hotel-Management-System/wiki#development-enviroment
 [sysr]: https://github.com/LBeghini/Hotel-Management-System/wiki/System-Requirements
 [fr]: https://github.com/LBeghini/Hotel-Management-System/wiki/System-Requirements#functional-requirements

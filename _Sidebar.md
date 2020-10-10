@@ -1,4 +1,4 @@
-# Hotel Management System
+# Hotel Management System Documentation
 
 * [Home][home]
    * [Features][feat]

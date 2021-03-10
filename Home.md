@@ -28,7 +28,7 @@ At the reception of the hotel, there will be a computer where a staff will login
 ## General description
 Here we will describe a few situations at a day in the hotel
 
-- Arrival
+### Arrival
 
 #### Guest booking
 1. Guest arrives at the hotel and ask the staff receptionist about the rooms
@@ -42,7 +42,7 @@ Here we will describe a few situations at a day in the hotel
 2. The staff receptionist checks if there is a booking with the guest's personal information. If not, he creates a new booking. If yes, he confirms the room assigned to the guest and deliver the keys.
 3. The guest choose to pay part of the reservation at this moment, the entire price or let to pay at the departure date 
 
-- Departure
+### Departure
 
 #### Guest payment
 1. Guest choose to either pay with cash or card

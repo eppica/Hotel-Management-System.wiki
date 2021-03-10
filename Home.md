@@ -37,12 +37,12 @@ Here we will describe a few situations at a day in the hotel
 2. The staff describes the room types and its respective prices
 3. Guest request to book a room of a certain type in a date range
 4. Staff create a booking using the guest's personal information
-5. The guest choose to pay part of the reservation at this moment, the entire price or let to pay at the departure date
+5. At this moment, the guest can choose to pay part of the reservation, the entire price or let to pay at the departure date 
 
 #### Guest check-in
 1. Guest arrives at the hotel and talk with the receptionist
 2. The staff receptionist checks if there is a booking with the guest's personal information. If not, he creates a new booking. If yes, he confirms the room assigned to the guest and deliver the keys.
-3. At this moment, the guest choose to pay part of the reservation, the entire price or let to pay at the departure date 
+3. At this moment, the guest can choose to pay part of the reservation, the entire price or let to pay at the departure date 
 
 ### Departure
 

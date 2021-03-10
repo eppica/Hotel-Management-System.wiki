@@ -101,7 +101,7 @@ The system must automatically determine the following attributes:
 ### FR11. The system must allow users to edit Guest
 If a Guest request an update in his account, both Staff and Owner must be able to provide the changes.
 
-### FR12. The system must allow the Staff to edit Booking
+### FR12. The system must allow users to edit Booking
 If it happens to be an update in the Booking, such as an increase in the number of days of the reservation, both Staff and Owner must be able to provide the changes.
 
 ## Specific Requirements
@@ -141,7 +141,7 @@ The Guest can pay for the reservation in portions, whenever he wants. For exampl
 However, the system must prevent the Guest to leave without paying for the entire price of the reservation.
 
 # Non-Functional Requirements
-These requirements do not affect the main functionality of the system.
+These requirements do not affect the main functionalities of the system.
 
 ### NFR01. The system must allow Owner to edit and delete Staff
 The system must allow the user Owner to update any attribute of users, except it's own access level.
@@ -154,3 +154,11 @@ If an user Staff make a mistake in the check-in or check-out input, it must cont
 
 ### NFR04. The system must automatically logout inactive users
 The system must logout the user if it does not detect any activity in 30 minutes to guarantee security.
+
+## Data inputs constraints
+
+### NFR05. Booking initial dates must not be before today's date
+The system must prevent users to type booking's arrival dates to days before current day
+
+### NFR06. Booking room must be available for the entire range date
+When selected a room in the booking, the system must guarantee that the room does not have a reservation or is not occupied for the selected arrival and departure given dates

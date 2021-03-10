@@ -1,4 +1,4 @@
-# :bellhop_bell: Hotel Management System Documentation
+# Hotel Management System Documentation
 
 This document describes the software requirements to a Hotel Management System, in order to help defining the system usage in real situations.
 

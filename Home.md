@@ -42,7 +42,7 @@ Here we will describe a few situations at a day in the hotel
 #### Guest check-in
 1. Guest arrives at the hotel and talk with the receptionist
 2. The staff receptionist checks if there is a booking with the guest's personal information. If not, he creates a new booking. If yes, he confirms the room assigned to the guest and deliver the keys.
-3. The guest choose to pay part of the reservation at this moment, the entire price or let to pay at the departure date 
+3. At this moment, the guest choose to pay part of the reservation, the entire price or let to pay at the departure date 
 
 ### Departure
 

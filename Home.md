@@ -17,7 +17,9 @@ Each room type has a price associated to it and a description, also given by the
 
 ### Hotel Reception
 At the reception of the hotel, there will be a computer where a staff will login to the system and be available to help guests. They will perform the following actions: 
-- Give customers information about the hotel (room availability, prices)
+- Give customers information about the hotel 
+   - Rooms availability
+   - Prices
 - Booking
 - Check-ins
 - Handle keys

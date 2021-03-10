@@ -40,7 +40,7 @@ The Staff is the basic user, and have limited access to the system, as described
 ### FR02. The system must control the access depending of the user role
 When the user types its credentials in the login page, the system must identify the role of the user and redirect its correct dashboard page. 
 
-## General requirements
+## Basic requirements
 
 ### FR03. The system allows the Owner to register Staff
 The owner inputs the following attributes of the user:

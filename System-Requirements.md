@@ -30,8 +30,8 @@ The Staff is the basic user, and have limited access to the system, as described
 | Room Type             | :heavy_check_mark: |                :x:|               :x: |                :x: |
 | Room                  | :heavy_check_mark: |                :x:|               :x: |                :x: |
 | User (Staff or Owner) |                :x: |                :x:|                :x:|                :x: |
-| Guest                 | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :heavy_check_mark: |
-| Booking               | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :heavy_check_mark: |
+| Guest                 | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |                :x: |
+| Booking               | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |                :x: |
 | Payment               | :heavy_check_mark: |:heavy_check_mark: |                :x:|                :x: |
 | Check-in              | :heavy_check_mark: |:heavy_check_mark: |                :x:|                :x: |
 | Check-out             | :heavy_check_mark: |:heavy_check_mark: |                :x:|                :x: |

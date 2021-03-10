@@ -11,11 +11,11 @@ The Owner is the administrator user, and have access to the whole system, as des
 
 |                       |               View |            Create |            Update |             Delete |
 | -------------         |              :----:|           :------:|            :-----:|             :-----:|
-| Room Type             | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :heavy_check_mark: |
-| Room                  | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :heavy_check_mark: |
+| Room Type             | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |                :x: |
+| Room                  | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |                :x: |
 | User (Staff or Owner) | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :heavy_check_mark: |
-| Guest                 | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :heavy_check_mark: |
-| Booking               | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :heavy_check_mark: |
+| Guest                 | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |                :x: |
+| Booking               | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |                :x: |
 | Payment               | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :heavy_check_mark: |
 | Check-in              | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :heavy_check_mark: |
 | Check-out             | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :heavy_check_mark: |
@@ -98,10 +98,10 @@ The staff or owner confirms the Check-out of the booking when the Guest departs.
 The system must automatically determine the following attributes:
 - Date and time of the check-out
 
-### FR11. The system must allow users to edit and delete Guest
+### FR11. The system must allow users to edit Guest
 If a Guest request an update in his account, both Staff and Owner must be able to provide the changes.
 
-### FR12. The system must allow the Staff to edit and delete Booking
+### FR12. The system must allow the Staff to edit Booking
 If it happens to be an update in the Booking, such as an increase in the number of days of the reservation, both Staff and Owner must be able to provide the changes.
 
 ## Specific Requirements

@@ -1,7 +1,8 @@
 # Hotel Management System Documentation
 
 * [Home][home]
-   * [Features][feat]
+   * [Definitions][def]
+   * [General Description][desc]
 * [System Requirements][sysr]
    * [Functional Requirements][fr]
    * [Non-Functional Requirements][nfr]
@@ -25,7 +26,8 @@
 
 
 [home]: https://github.com/LBeghini/Hotel-Management-System/wiki
-[feat]: https://github.com/LBeghini/Hotel-Management-System/wiki#features
+[def]: https://github.com/eppica/Hotel-Management-System/wiki#definitions
+[desc]: https://github.com/eppica/Hotel-Management-System/wiki#general-description
 [sysr]: https://github.com/LBeghini/Hotel-Management-System/wiki/System-Requirements
 [fr]: https://github.com/LBeghini/Hotel-Management-System/wiki/System-Requirements#functional-requirements
 [nfr]: https://github.com/LBeghini/Hotel-Management-System/wiki/System-Requirements#non-functional-requirements

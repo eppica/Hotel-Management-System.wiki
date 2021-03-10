@@ -1,15 +1,5 @@
-# Hotel Management System Documentation
+# :bellhop_bell: Hotel Management System Documentation
 
-Hotel Management System is a web application developed mainly in Java to Language Programming class of our IT course. It is supposed to supply the basics necessities of a real hotel, improving our knowledge about programming and real necessities of business. 
+This document describes the software requirements to a Hotel Management System, in order to help defining the system usage in real situations.
 
-
-## Features
-
-- Booking
-- Check-in and check-out
-- Guests management
-- Rooms management
-- Room Types management
-- Staff management
-- Access Control
-- Strategics reports
+The goal of Hotel Management System is to supply the basics necessities of a real hotel, receiving guests and managing rooms. 

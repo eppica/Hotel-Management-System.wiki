@@ -13,8 +13,6 @@ The hotel contains rooms without a maximum number. The rooms are manage by the h
 
 Each room type has a price associated to it and a description, also given by the owner.  
 
-<img src="https://github.com/eppica/Hotel-Management-System/blob/master/img/documentation/door.png" width="300px">
-
 ### Hotel Reception
 At the reception of the hotel, there will be a computer where a staff will login to the system and be available to help guests. They will perform the following actions: 
 - Give customers information about the hotel 
@@ -25,7 +23,7 @@ At the reception of the hotel, there will be a computer where a staff will login
 - Handle keys
 - Payments
 - Check-outs  
-<img src="https://github.com/eppica/Hotel-Management-System/blob/master/img/documentation/information-desk.png" width="300px">
+
 
 ## General description
 Here we will describe a few situations at a day in the hotel

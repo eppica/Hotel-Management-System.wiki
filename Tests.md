@@ -27,7 +27,11 @@ We chose a method from the Hotel class to build the test cases. The Calculate Si
 From the `calculateSituation` method, each command block and condition was enumerated:
 
 ```java
-public static String calculateSituation(Double occupiedRoomsPercentage, Double checkInPercentage, Double checkOutPercentage, Integer bookingQuantity){
+public static String calculateSituation(
+       Double occupiedRoomsPercentage, 
+       Double checkInPercentage, 
+       Double checkOutPercentage, 
+       Integer bookingQuantity){
 
         if(occupiedRoomsPercentage>80){                              //1
             if(checkInPercentage>checkOutPercentage){                //2

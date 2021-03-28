@@ -21,6 +21,12 @@
 * [Diagrams][dia]
    * [Class Diagram][cdia]
    * [Database Diagram][dbdia]
+* [Tests][test]
+   * [Test method][tmet]
+   * [Defining test cases][tcases]
+      * [Enumerate conditions][enum]
+      * [Cyclomatic graph][cycgraph]
+      * [Determine test cases][determtest]
 
 
 
@@ -46,3 +52,10 @@
 [dia]: https://github.com/LBeghini/Hotel-Management-System/wiki/Diagrams
 [cdia]: https://github.com/LBeghini/Hotel-Management-System/wiki/Diagrams#class-diagram
 [dbdia]: https://github.com/LBeghini/Hotel-Management-System/wiki/Diagrams#database-diagram
+
+[test]: https://github.com/eppica/Hotel-Management-System/wiki/Tests
+[tmet]: https://github.com/eppica/Hotel-Management-System/wiki/Tests#the-test-method
+[tcases]: https://github.com/eppica/Hotel-Management-System/wiki/Tests#defining-the-test-cases
+[enum]: https://github.com/eppica/Hotel-Management-System/wiki/Tests#enumerate-conditions-and-command-blocks
+[cycgraph]: https://github.com/eppica/Hotel-Management-System/wiki/Tests#cyclomatic-complexity-graph
+[determtest]: https://github.com/eppica/Hotel-Management-System/wiki/Tests#determine-test-cases

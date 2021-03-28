@@ -118,17 +118,16 @@ From the analysis of the Cyclomatic Complexity, the test cases are determined:
 | **3**       | 0.81           | 0.0         | 0.0          | 0.41               | High risk of overbooking      |
 | **4**       | 0.81           | 0.0         | 0.0          | 0.40               | Medium risk of overbooking    |
 | **5**       | 0.81           | 0.0         | 1.0          | 0.41               | Slightly risk of overbooking  |
-| **6**       | 0.80           | 0.0         | 1.0          | 0.40               | Low risk of loss              |
-| **7**       | 0.80           | 1.0         | 0.0          | 0.41               | Slightly risk of loss         |
-| **8**       | 0.80           | 1.0         | 0.0          | 0.40               | Medium risk of loss           |
-| **9**       | 0.80           | 0.0         | 0.0          | 0.41               | High risk of loss             |
-| **10**      | 0.80           | 0.0         | 0.0          | 0.40               | Almost loss                   |
-| **11**      | 0.80           | 0.0         | 1.0          | 0.41               | Loss                          |
-| **12**      | 0.34           | 0.0         | 1.0          | 0.40               | Low risk of bankrupt          |
-| **13**      | 0.34           | 1.0         | 0.0          | 0.41               | Slightly risk of bankrupt     |
-| **14**      | 0.34           | 1.0         | 0.0          | 0.40               | Low risk of overbooking       |
-| **15**      | 0.34           | 0.0         | 0.0          | 0.41               | Medium risk of bankrupt       |
-| **16**      | 0.34           | 0.0         | 0.0          | 0.40               | High risk of bankrupt         |
-| **17**      | 0.34           | 0.0         | 1.0          | 0.41               | Almost bankrupt               |
-| **18**      | 0.34           | 0.0         | 1.0          | 0.40               | Bankrupt                      |
-
+| **6**       | 0.81           | 0.0         | 1.0          | 0.40               | Low risk of overbooking       |
+| **7**       | 0.80           | 1.0         | 0.0          | 0.41               | Low risk of loss              |
+| **8**       | 0.80           | 1.0         | 0.0          | 0.40               | Slightly risk of loss         |
+| **9**       | 0.80           | 0.0         | 0.0          | 0.41               | Medium risk of loss           |
+| **10**      | 0.80           | 0.0         | 0.0          | 0.40               | High risk of loss             |
+| **11**      | 0.80           | 0.0         | 1.0          | 0.41               | Almos Loss                    |
+| **12**      | 0.80           | 0.0         | 1.0          | 0.40               | Loss                          |
+| **13**      | 0.39           | 1.0         | 0.0          | 0.41               | Low risk of bankrupt          |
+| **14**      | 0.39           | 1.0         | 0.0          | 0.40               | Slightly risk of bankrupt     |
+| **15**      | 0.39           | 0.0         | 0.0          | 0.41               | Medium risk of bankrupt       |
+| **16**      | 0.39           | 0.0         | 0.0          | 0.40               | High risk of bankrupt         |
+| **17**      | 0.39           | 0.0         | 1.0          | 0.41               | Almost bankrupt               |
+| **18**      | 0.39           | 0.0         | 1.0          | 0.40               | Bankrupt                      |

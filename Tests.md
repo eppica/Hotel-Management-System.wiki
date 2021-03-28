@@ -1,6 +1,6 @@
 ## The test method
 
-We chose a method from the Hotel class to build the test cases. The Calculate Situation method evaluates the situation of the hotel based on the percentage of the occupied rooms, check-ins and check-outs, and the quantity of bookings. 
+We chose a method from the Hotel class to build the test cases. The Calculate Situation method evaluates the situation of the hotel based on the percentage of the occupied rooms, check-ins and check-outs, and bookings. 
 
 |     Analysis                 | Rooms situation             | Movement              | Incoming bookings      | 
 |  :-------                    | :-----:                     | :-------:             | :-----:                |

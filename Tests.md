@@ -2,26 +2,26 @@
 
 We chose a method from the Hotel class to build the test cases. The Calculate Situation method evaluates the situation of the hotel based on the percentage of the occupied rooms, difference between check-ins and check-outs, and bookings. 
 
-|     Analysis                 | Rooms situation             | Movement              | Incoming bookings      | 
-|  :-------                    | :-----:                     | :-------:             | :-----:                |
-| Overbooked                   | occupied rooms > 0.8        | check-in > check-out  | booking quantity > 40  |
-| Almost overbooked            | occupied rooms > 0.8        | check-in > check-out  | booking quantity <= 40 |
-| High risk of overbooking     | occupied rooms > 0.8        | check-in = check-out  | booking quantity > 40  |  
-| Medium risk of overbooking   | occupied rooms > 0.8        | check-in = check-out  | booking quantity <= 40 | 
-| Slightly risk of overbooking | occupied rooms > 0.8        | check-in < check-out  | booking quantity > 40  | 
-| Low risk overbooking         | occupied rooms > 0.8        | check-in < check-out  | booking quantity <= 40 |
-| Low risk of loss             | 0.4 < occupied rooms <= 0.8 | check-in > check-out  | booking quantity > 40  |
-| Slightly risk of loss        | 0.4 < occupied rooms <= 0.8 | check-in > check-out  | booking quantity <= 40 | 
-| Medium risk of loss          | 0.4 < occupied rooms <= 0.8 | check-in = check-out  | booking quantity > 40  |
-| High risk of loss            | 0.4 < occupied rooms <= 0.8 | check-in = check-out  | booking quantity <= 40 |
-| Almost loss                  | 0.4 < occupied rooms <= 0.8 | check-in < check-out  | booking quantity > 40  |
-| Loss                         | 0.4 < occupied rooms <= 0.8 | check-in < check-out  | booking quantity <= 40 |
-| Low risk of bankrupt         | occupied rooms <= 0.4       | check-in > check-out  | booking quantity > 40  |
-| Slightly risk of bankrupt    | occupied rooms <= 0.4       | check-in > check-out  | booking quantity <= 40 | 
-| Medium risk of bankrupt      | occupied rooms <= 0.4       | check-in = check-out  | booking quantity > 40  |
-| High risk of bankrupt        | occupied rooms <= 0.4       | check-in = check-out  | booking quantity <= 40 |
-| Almost bankrupt              | occupied rooms <= 0.4       | check-in < check-out  | booking quantity > 40  |
-| Bankrupt                     | occupied rooms <= 0.4       | check-in < check-out  | booking quantity <= 40 |
+|     Analysis                 | Rooms situation             | Movement              | Incoming bookings       | 
+|  :-------                    | :-----:                     | :-------:             | :-----:                 |
+| Overbooked                   | occupied rooms > 0.8        | check-in > check-out  | booking quantity > 0.4  |
+| Almost overbooked            | occupied rooms > 0.8        | check-in > check-out  | booking quantity <= 0.4 |
+| High risk of overbooking     | occupied rooms > 0.8        | check-in = check-out  | booking quantity > 0.4  |  
+| Medium risk of overbooking   | occupied rooms > 0.8        | check-in = check-out  | booking quantity <= 0.4 | 
+| Slightly risk of overbooking | occupied rooms > 0.8        | check-in < check-out  | booking quantity > 0.4  | 
+| Low risk overbooking         | occupied rooms > 0.8        | check-in < check-out  | booking quantity <= 0.4 |
+| Low risk of loss             | 0.4 < occupied rooms <= 0.8 | check-in > check-out  | booking quantity > 0.4  |
+| Slightly risk of loss        | 0.4 < occupied rooms <= 0.8 | check-in > check-out  | booking quantity <= 0.4 | 
+| Medium risk of loss          | 0.4 < occupied rooms <= 0.8 | check-in = check-out  | booking quantity > 0.4  |
+| High risk of loss            | 0.4 < occupied rooms <= 0.8 | check-in = check-out  | booking quantity <= 0.4 |
+| Almost loss                  | 0.4 < occupied rooms <= 0.8 | check-in < check-out  | booking quantity > 0.4  |
+| Loss                         | 0.4 < occupied rooms <= 0.8 | check-in < check-out  | booking quantity <= 0.4 |
+| Low risk of bankrupt         | occupied rooms <= 0.4       | check-in > check-out  | booking quantity > 0.4  |
+| Slightly risk of bankrupt    | occupied rooms <= 0.4       | check-in > check-out  | booking quantity <= 0.4 | 
+| Medium risk of bankrupt      | occupied rooms <= 0.4       | check-in = check-out  | booking quantity > 0.4  |
+| High risk of bankrupt        | occupied rooms <= 0.4       | check-in = check-out  | booking quantity <= 0.4 |
+| Almost bankrupt              | occupied rooms <= 0.4       | check-in < check-out  | booking quantity > 0.4  |
+| Bankrupt                     | occupied rooms <= 0.4       | check-in < check-out  | booking quantity <= 0.4 |
 
 ## Defining the test cases
 

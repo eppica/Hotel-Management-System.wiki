@@ -429,7 +429,10 @@ describe('Admin', () => {
     cy.get('button').contains('New Room').click();
 
     cy.get('input[name="number"]').type('999');
-    cy.get('select[name="id_room_type"] option').eq(1).then(element => cy.get('select[name=id_room_type]').select(element.val()));
+    cy.get('select[name="id_room_type"] option').eq(1).then(
+    element => 
+        cy.get('select[name=id_room_type]').select(element.val())
+    );
 
     cy.get('input[type="submit"]').contains('Submit').click();
 
@@ -476,9 +479,15 @@ describe('Admin', () => {
 
     cy.get('input[name="arrival"]').type('2022-04-01');
     cy.get('input[name="departure"]').type('2022-04-30');
-    cy.get('select[name="room_type"] option').eq(1).then(element => cy.get('select[name=room_type]').select(element.val()));
-    cy.get('select[name="id_room"] option').eq(1).then(element => cy.get('select[name=id_room]').select(element.val()));
-    cy.get('select[name="id_guest"] option').eq(1).then(element => cy.get('select[name=id_guest]').select(element.val()));
+    cy.get('select[name="room_type"] option').eq(1).then(
+        element => cy.get('select[name=room_type]').select(element.val())
+    );
+    cy.get('select[name="id_room"] option').eq(1).then(
+        element => cy.get('select[name=id_room]').select(element.val())
+    );
+    cy.get('select[name="id_guest"] option').eq(1).then(
+        element => cy.get('select[name=id_guest]').select(element.val())
+    );
 
     cy.get('input[type="submit"]').contains('Submit').click();
 

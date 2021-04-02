@@ -133,7 +133,9 @@ From the analysis of the Cyclomatic Complexity, the test cases are determined:
 | **18**      | 0.39           | 0.0         | 1.0          | 0.40               | Bankrupt                      |
 
 
-### Implemented test cases
+## Implemented test cases
+
+### JUnit Tests
 
 ```java
 package model;
@@ -344,3 +346,7 @@ public class HotelTest {
 
 }
 ```
+
+<img src="https://github.com/eppica/Hotel-Management-System/blob/master/img/JUnitPassedTests.png" width="300px">
+
+
